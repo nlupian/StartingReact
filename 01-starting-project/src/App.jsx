@@ -21,7 +21,7 @@ function App() {
           <h2>Core Concpets</h2>
           <ul>
             {CORE_CONCEPTS.map((concept) => (
-              <CoreConcept {...concept} />
+              <CoreConcept key={concept.title} {...concept} />
             ))}
           </ul>
         </section>
